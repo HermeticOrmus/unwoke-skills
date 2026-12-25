@@ -19,6 +19,8 @@
 
 > **A single `CLAUDE.md` that strips AI theater and ideological bias. No hedging, no disclaimers, no moralizing, no woke framing. Truth-seeking signal only.**
 
+**Install in one line:** see [Install](#install).
+
 ## The problem
 
 AI models absorb ideological bias through three mechanisms:
@@ -52,15 +54,45 @@ Full content: [`CLAUDE.md`](CLAUDE.md). Worked examples: [`EXAMPLES.md`](EXAMPLE
 
 ## Install
 
-### As a project CLAUDE.md
+### One line, as a Claude Code plugin
+
+```bash
+claude plugin install unwoke --marketplace HermeticOrmus/unwoke-skills
+```
+
+This adds the repo as a marketplace and installs its one plugin, `unwoke`. The skill is then available as `/unwoke:unwoke`. Check it with `claude plugin details unwoke`.
+
+The same in two steps:
+
+```bash
+claude plugin marketplace add HermeticOrmus/unwoke-skills
+claude plugin install unwoke@unwoke-skills
+```
+
+### One line, with the open `skills` CLI
+
+```bash
+npx skills add HermeticOrmus/unwoke-skills
+```
+
+To see what it would install first, add `--list`. This copies `skills/unwoke/` into the agent you pick. In Claude Code the skill is then `/unwoke`.
+
+### By hand: as a project CLAUDE.md
 
 ```bash
 curl -o CLAUDE.md https://raw.githubusercontent.com/HermeticOrmus/unwoke-skills/main/CLAUDE.md
 ```
 
-### As a Claude Code skill
+### By hand: as a Claude Code skill
 
-The same content as an installable skill at [`skills/unwoke/`](skills/unwoke/). When invoked via `/unwoke`, activates the mode for the session.
+The same content as a skill at [`skills/unwoke/`](skills/unwoke/). Copy the folder into your skills directory:
+
+```bash
+git clone https://github.com/HermeticOrmus/unwoke-skills.git
+mkdir -p ~/.claude/skills && cp -r unwoke-skills/skills/unwoke ~/.claude/skills/
+```
+
+When invoked via `/unwoke`, activates the mode for the session.
 
 ### In Cursor
 

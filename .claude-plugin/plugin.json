@@ -1,0 +1,12 @@
+{
+  "name": "unwoke",
+  "description": "Direct communication mode: no hedging, no disclaimers, no moralizing, no ideological framing. Symmetric engagement across positions.",
+  "author": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "homepage": "https://github.com/HermeticOrmus/unwoke-skills",
+  "repository": "https://github.com/HermeticOrmus/unwoke-skills",
+  "license": "MIT",
+  "keywords": ["communication", "directness", "writing", "skills"]
+}
