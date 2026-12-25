@@ -1,0 +1,15 @@
+{
+  "name": "unwoke-skills",
+  "description": "One plugin: the unwoke skill for Claude Code.",
+  "owner": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "plugins": [
+    {
+      "name": "unwoke",
+      "source": "./",
+      "description": "Direct communication mode: no hedging, no disclaimers, no moralizing, no ideological framing. Symmetric engagement across positions."
+    }
+  ]
+}
